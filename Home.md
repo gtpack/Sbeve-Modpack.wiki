@@ -1,1 +1,1 @@
-Welcome to the Sbeve-s-Modpack wiki!
+Welcome to the Sbeve Modpack wiki!
