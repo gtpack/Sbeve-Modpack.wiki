@@ -11,6 +11,7 @@ Survival Transit Map: [mc.sbeve.lol:8031](http://mc.sbeve.lol:8031/)
 
 ## General Commands
 All available commands are listed here! If you need a quick in-game reference to a few useful command then type /help while you are in the world.
+
 /sethome <name> - Sets your home at your current position
 
 /delhome <name> ━ Removes the specified home.
